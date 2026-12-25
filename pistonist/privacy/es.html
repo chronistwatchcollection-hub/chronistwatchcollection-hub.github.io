@@ -12,6 +12,7 @@ nav{display:flex;flex-wrap:wrap;gap:6px 14px;border-top:1px solid var(--line);ma
 <li>Todo se guarda en tu equipo. Si activas iCloud, también en tu propia base privada de iCloud, que Pistonist no puede leer.</li>
 <li>La app funciona sin conexión. Solo usa internet para iCloud, si lo activas; para las compras en la App Store; para buscar datos de referencia al día, algo que puedes apagar en Ajustes; y para los llamados a revisión, cuando los pides.</li>
 <li>Lo que compartes sale solo cuando tú lo eliges, y solo hacia quien tú eliges.</li>
+<li>Con «Siri y Atajos», un resumen de tus vehículos queda en tu equipo para que Siri y la búsqueda del sistema respondan sin abrir la app: sus nombres, los kilómetros y lo que vence, sin montos, patentes, VIN ni dueños. Se apaga en Ajustes › Funciones.</li>
 </ul>
 <h2>Qué se guarda y dónde</h2>
 <ul>
@@ -22,7 +23,7 @@ nav{display:flex;flex-wrap:wrap;gap:6px 14px;border-top:1px solid var(--line);ma
 <ul>
 <li>Si activas la sincronización, cada registro viaja a tu base privada de iCloud y de ahí a tus otros equipos con la misma cuenta de Apple: iPhone, iPad y Mac.</li>
 <li>Solo tu cuenta puede leer esa base. El texto de cada registro va además en un campo cifrado con claves de tu llavero de iCloud, que ni Apple ni Pistonist pueden leer. Las fotos viajan como archivos en la misma base privada, protegidas por el cifrado de iCloud.</li>
-<li>La apagas en Ajustes cuando quieras. Lo que ya está en iCloud se borra desde los ajustes de iCloud del sistema, en Administrar almacenamiento › Pistonist.</li>
+<li>La apagas en Ajustes cuando quieras. Lo que ya está en iCloud se borra desde la configuración de iCloud del sistema, en Administrar almacenamiento › Pistonist.</li>
 </ul>
 <h2>iCloud: compartir un vehículo, tu garaje o una colección</h2>
 <ul>
@@ -61,10 +62,10 @@ nav{display:flex;flex-wrap:wrap;gap:6px 14px;border-top:1px solid var(--line);ma
 </ul>
 <h2>Permisos del equipo, y para qué</h2>
 <ul>
-<li>Micrófono: solo mientras mides el ralentí, después de tocar «Escuchar». El sonido se analiza en el equipo. La grabación no se guarda, salvo que tú elijas guardarla; se guardan las cifras y una huella del sonido, que sirve de referencia para comparar las tomas siguientes.</li>
+<li>Micrófono: solo mientras mides el ralentí, después de tocar «Escuchar». El sonido se analiza en el equipo. La grabación no se guarda, salvo que tú elijas guardarla; se guardan las cifras y una huella del sonido, que sirve de referencia para comparar las tomas siguientes. También en la prueba de vibración en ralentí, si dejas marcado «Medir la rpm por el micrófono»: ahí solo cuenta las rpm, y el sonido no se guarda.</li>
 <li>Ubicación: solo cuando tú activas el GPS en una prueba de aceleración, de frenado, del velocímetro y el odómetro o de vibración en marcha, y solo mientras dura; nunca al abrir la app ni en segundo plano. Las pruebas usan la velocidad, el rumbo y la altura que da el GPS, y no guardan la posición.</li>
-<li>Movimiento y barómetro: durante las pruebas de aceleración, frenado, dirección y vibración. Y, solo si enciendes «Salidas» en Ajustes › Funciones, el registro de actividad del iPhone (Movimiento y forma física), sin la ubicación, para proponerte las salidas en auto; tú eliges el vehículo o la descartas.</li>
-<li>Cámara y fotos: para las fotos de tus vehículos y documentos, y para leer con la cámara el DOT de los neumáticos y otros números. La lectura se hace en el equipo. Las fotos se guardan reducidas y sin ubicación; del archivo original solo se lee la fecha de la toma.</li>
+<li>Movimiento y barómetro: durante las pruebas de aceleración, frenado, dirección y vibración. Y, solo si enciendes «Salidas» en Ajustes › Funciones, el registro de actividad del iPhone (Condición y actividad física), sin la ubicación, para proponerte las salidas en auto; tú eliges el vehículo o la descartas.</li>
+<li>Cámara y fotos: para las fotos de tus vehículos y documentos, y para leer el DOT de los neumáticos, otros números y, si fotografías o eliges una factura, su fecha, los kilómetros, el costo, el taller y lo que se hizo. La lectura se hace en el equipo y nada de eso sale de él. Las fotos se guardan reducidas y sin ubicación; del archivo original solo se lee la fecha de la toma.</li>
 <li>Bluetooth, red local y cable: solo para conectar el adaptador OBD-II que tú eliges (por Bluetooth, uno Wi-Fi por la red local o, en el Mac, por cable). Pistonist lee los datos del vehículo y nunca borra códigos ni escribe en él. Lo leído (testigo, códigos, monitores, VIN y kilometraje) queda en la historia del vehículo, en tu equipo; viaja en un traspaso o una copia de consulta solo si tú lo compartes, y el VIN sigue la privacidad que elijas al compartir. El adaptador se recuerda en este equipo para conectarse directo.</li>
 <li>Notificaciones: para los recordatorios de vencimientos y mantenciones. Las programa tu equipo y llegan sin pasar por ningún servidor.</li>
 <li>Calendario: Pistonist no pide acceso a tu calendario. Si quieres los vencimientos ahí, la app crea un archivo que tú abres con tu app de calendario.</li>
@@ -73,7 +74,7 @@ nav{display:flex;flex-wrap:wrap;gap:6px 14px;border-top:1px solid var(--line);ma
 <h2>Compras y lo que comparte Apple</h2>
 <ul>
 <li>Las compras las procesa Apple. Pistonist solo recibe la confirmación de que la compra existe; nunca ve tu nombre, tu correo ni tu medio de pago.</li>
-<li>Apple entrega al desarrollador cifras sumadas de descargas y ventas y, si en los ajustes del equipo permites compartir análisis con los desarrolladores, informes de fallos sin tu identidad. Pistonist no agrega nada a esos informes.</li>
+<li>Apple entrega al desarrollador cifras sumadas de descargas y ventas y, si en la configuración del equipo permites compartir análisis con los desarrolladores, informes de fallos sin tu identidad. Pistonist no agrega nada a esos informes.</li>
 </ul>
 <h2>Datos de otras personas</h2>
 <ul>
@@ -83,7 +84,7 @@ nav{display:flex;flex-wrap:wrap;gap:6px 14px;border-top:1px solid var(--line);ma
 <h2>Borrar</h2>
 <ul>
 <li>Borrar un vehículo borra todo lo suyo, también en tu iCloud si sincronizas.</li>
-<li>Borrar la app borra sus datos de este equipo. La copia de iCloud se borra aparte, en los ajustes de iCloud del sistema.</li>
+<li>Borrar la app borra sus datos de este equipo. La copia de iCloud se borra aparte, en la configuración de iCloud del sistema.</li>
 </ul>
 <h2>Menores</h2>
 <ul>
@@ -91,7 +92,7 @@ nav{display:flex;flex-wrap:wrap;gap:6px 14px;border-top:1px solid var(--line);ma
 </ul>
 <h2>Cambios y contacto</h2>
 <ul>
-<li>Si esta política cambia, la nota de la versión lo dirá y esta página llevará la fecha nueva. Vigente desde: 6 de diciembre de 2026.</li>
+<li>Si esta política cambia, la nota de la versión lo dirá y esta página llevará la fecha nueva. Vigente desde: 25 de diciembre de 2026.</li>
 <li>Contacto: chronistwatchcollection@gmail.com, el mismo que aparece en «Acerca de» dentro de la app.</li>
 </ul><p><a href="../es.html">Soporte</a></p>
 <nav><a href="es.html" hreflang="es" lang="es" aria-current=page>Español</a> <a href="en.html" hreflang="en" lang="en">English</a> <a href="pt.html" hreflang="pt" lang="pt">Português</a> <a href="fr.html" hreflang="fr" lang="fr">Français</a> <a href="de.html" hreflang="de" lang="de">Deutsch</a> <a href="it.html" hreflang="it" lang="it">Italiano</a> <a href="nl.html" hreflang="nl" lang="nl">Nederlands</a> <a href="pl.html" hreflang="pl" lang="pl">Polski</a> <a href="tr.html" hreflang="tr" lang="tr">Türkçe</a> <a href="ru.html" hreflang="ru" lang="ru">Русский</a> <a href="ja.html" hreflang="ja" lang="ja">日本語</a> <a href="zh.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a> <a href="zh-Hant.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a> <a href="ko.html" hreflang="ko" lang="ko">한국어</a></nav></main></body></html>
